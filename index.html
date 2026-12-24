@@ -1,95 +1,34 @@
-<!DOCTYPE html>
-<html lang="en">
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Adrián López</title>
-<style>
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-    background: #0d1117;
-    color: #c9d1d9;
-    min-height: 100vh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-  main {
-    max-width: 640px;
-    padding: 2rem;
-    text-align: center;
-  }
-  h1 {
-    font-size: 2.2rem;
-    color: #f0f6fc;
-    margin-bottom: .4rem;
-  }
-  .location {
-    color: #8b949e;
-    font-size: 1rem;
-    margin-bottom: 1.6rem;
-  }
-  .bio {
-    color: #8b949e;
-    font-size: 1.05rem;
-    line-height: 1.6;
-    margin-bottom: 2rem;
-  }
-  .projects {
-    text-align: left;
-    margin-bottom: 2rem;
-  }
-  .projects h2 {
-    font-size: 1.1rem;
-    color: #f0f6fc;
-    margin-bottom: .6rem;
-  }
-  .projects ul {
-    list-style: none;
-    padding: 0;
-  }
-  .projects li {
-    margin-bottom: .35rem;
-  }
-  .projects a {
-    color: #58a6ff;
-    text-decoration: none;
-  }
-  .projects a:hover { text-decoration: underline; }
-  .projects .desc {
-    color: #8b949e;
-    font-size: .9rem;
-    margin-left: .5rem;
-  }
-  .links { margin-top: 1.5rem; }
-  .links a {
-    color: #58a6ff;
-    text-decoration: none;
-    margin: 0 .8rem;
-    font-size: .95rem;
-  }
-  .links a:hover { text-decoration: underline; }
-</style>
-<main>
-  <h1>Adrián López</h1>
-  <p class="location">España</p>
-  <p class="bio">Software developer and Linux enthusiast.<br>Climbing, hardware hacking, and open source.</p>
-  <div class="projects">
-    <h2>Projects</h2>
-    <ul>
-      <li><a href="https://github.com/adrianlzt/carthago-analysis">carthago-analysis</a><span class="desc">— Motorhome price scraper and analysis from Leboncoin</span></li>
-      <li><a href="https://github.com/adrianlzt/ml-regression-vs-mlp">ml-regression-vs-mlp</a><span class="desc">— Interactive ML visualization: linear regression vs neural networks</span></li>
-      <li><a href="https://github.com/adrianlzt/crux-sync">crux-sync</a><span class="desc">— Side-by-side climbing video comparison for technique analysis</span></li>
-      <li><a href="https://github.com/adrianlzt/cobertura-movistar">cobertura-movistar</a><span class="desc">— WMS map service with Movistar mobile coverage for outdoor navigation</span></li>
-      <li><a href="https://github.com/adrianlzt/llm-echo">llm-echo</a><span class="desc">— OpenAI-compatible echo endpoint for testing LLM integrations</span></li>
-      <li><a href="https://github.com/adrianlzt/alquilar-vs-comprar">alquilar-vs-comprar</a><span class="desc">— Rent vs buy home financial comparison calculator</span></li>
-      <li><a href="https://github.com/adrianlzt/8anu-dashboard">8anu-dashboard</a><span class="desc">— Grafana dashboard visualizing 8a.nu climbing data</span></li>
-      <li><a href="https://github.com/adrianlzt/correcteur_flottant">correcteur_flottant</a><span class="desc">— Android app using LLMs to correct sentences for language learning</span></li>
-      <li><a href="https://github.com/adrianlzt/crag-router-annotator">crag-router-annotator</a><span class="desc">— Create route flashes of climbing crags, mobile PWA</span></li>
-    </ul>
-  </div>
-  <div class="links">
-    <a href="https://github.com/adrianlzt">GitHub</a>
-  </div>
-</main>
-</html>
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Adrián López</title><meta name="description" content="Apps y proyectos de Adrián López"><style>:root{color-scheme:light dark;--f:#f6f7f4;--t:#1d2522;--s:#5b6762;--l:#d9ded8;--c:#fff;--a:#1f6b4f}
+@media(prefers-color-scheme:dark){:root{--f:#141917;--t:#e8ece9;--s:#9aa7a1;--l:#2b3330;--c:#1b211f;--a:#7cc9a8}}
+body{background:var(--f);color:var(--t);margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:28px 18px 48px;box-sizing:border-box}a{color:var(--a)}
+h2{font-size:15px;color:var(--s);font-weight:600;margin:28px 0 6px}
+.cab{display:flex;justify-content:space-between;align-items:baseline;gap:16px}h1{font-size:30px;margin:0}.cab a{font-size:14px;color:var(--s);padding:8px 0}
+.bio{font-size:17px;color:var(--s);margin:8px 0 30px;max-width:36em}.fila{display:block;padding:13px 0;border-top:1px solid var(--l);text-decoration:none}
+.fila b{font-size:18px;font-weight:600}.fila span{display:block;color:var(--t);font-size:15px;margin-top:2px;line-height:1.4}
+.pie{margin-top:34px;border-top:1px solid var(--l);padding-top:14px;font-size:15px}</style></head><body><main>
+<div class="cab"><h1>Adrián López</h1><a href="https://panel.adrianlzt.com" rel="nofollow">Entrar</a></div>
+<p class="bio">Programo, escalo y trasteo con hardware. Aquí están las cosas que he hecho y que puedes usar.</p>
+<h2>Escalada</h2>
+<a class="fila" href="https://crag-one.vercel.app"><b>CRAg</b><span>Dibuja vías y betas sobre la foto de la pared</span></a>
+<a class="fila" href="https://cragshade.k8s.adrianlzt.com"><b>CragShade</b><span>Cuándo le da el sol a una pared, con fotos 360</span></a>
+<a class="fila" href="https://climbing-ot-threshold.vercel.app"><b>ClimbingOT</b><span>Calcula tu umbral de oclusión con un test 9/1 y un dinamómetro</span></a>
+<h2>Dinero</h2>
+<a class="fila" href="https://alquilar-vs-comprar.vercel.app"><b>¿Comprar o alquilar?</b><span>Simula comprar casa frente a alquilar e invertir</span></a>
+<a class="fila" href="https://jubilacion.k8s.adrianlzt.com"><b>¿Cuándo me jubilo?</b><span>Jubilación anticipada con 1.000 simulaciones, pensión e IRPF</span></a>
+<h2>Casa y viajes</h2>
+<a class="fila" href="https://boas-noites.vercel.app"><b>Boas Noites</b><span>Sitios para dormir en autocaravana, con más filtros</span></a>
+<h2>Herramientas</h2>
+<a class="fila" href="https://tasksync-three.vercel.app"><b>TaskSync</b><span>Busca en tus Google Tasks</span></a>
+<a class="fila" href="https://v0-protractor-web-app.vercel.app"><b>Transportador de ángulos</b><span>Mide ángulos sobre una imagen</span></a>
+<a class="fila" href="https://github.com/adrianlzt/llm-echo"><b>LLM echo</b><span>API compatible con OpenAI que devuelve lo que le mandas</span></a>
+<h2>Código</h2>
+<a class="fila" href="https://github.com/adrianlzt/correcteur_flottant"><b>correcteur_flottant</b><span>App Android que corrige textos con un LLM</span></a>
+<a class="fila" href="https://github.com/adrianlzt/crux-sync"><b>crux-sync</b><span>App Android para comparar dos vídeos a la vez</span></a>
+<a class="fila" href="https://github.com/adrianlzt/desmitificando-llms"><b>desmitificando-llms</b><span>Curso corto: cómo funcionan los LLM, desde la API</span></a>
+<a class="fila" href="https://github.com/adrianlzt/cerebro"><b>cerebro</b><span>Chuletas, ideas y documentación</span></a>
+<a class="fila" href="https://github.com/adrianlzt/tw-gtasks-sync"><b>tw-gtasks-sync</b><span>Google Tasks sincronizado con Taskwarrior</span></a>
+<a class="fila" href="https://github.com/adrianlzt/opencode-telegram"><b>opencode-telegram</b><span>OpenCode desde Telegram</span></a>
+<a class="fila" href="https://github.com/adrianlzt/hangboard-unlevel-edge"><b>hangboard-unlevel-edge</b><span>Tabla de una mano con regleta inclinada, paramétrica</span></a>
+<p class="pie"><a href="https://github.com/adrianlzt">Todo lo demás, en GitHub</a></p></main></body></html>
